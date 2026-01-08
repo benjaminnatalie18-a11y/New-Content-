@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Content Engine 2.0 | Artist Series Max Shells</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --space-black: #050a14;
+            --snow-white: #FFFAFA;
+            --card-bg: #0f172a;
+            --accent-glow: rgba(255, 250, 250, 0.1);
+        }
+
+        body {
+            background-color: var(--space-black);
+            color: var(--snow-white);
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 60vh;
+            background: linear-gradient(rgba(5, 10, 20, 0.6), rgba(5, 10, 20, 0.9)), 
+                        url('https://i.postimg.cc/cLsrzTkV/airpod-max-cases-aop-(1).jpg'); 
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 { font-weight: 900; font-size: clamp(2rem, 8vw, 4rem); margin: 0; text-transform: uppercase; }
+        .hero p { font-size: 1rem; letter-spacing: 3px; font-weight: 300; text-transform: uppercase; }
+
+        /* Multi-Image Gallery */
+        .gallery-title { text-align: center; margin-top: 60px; font-weight: 900; letter-spacing: 2px; text-transform: uppercase; }
+        
+        .image-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 20px;
+            max-width: 1400px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .gallery-item {
+            background: var(--card-bg);
+            border: 1px solid var(--accent-glow);
+            padding: 10px;
+            transition: 0.4s;
+        }
+
+        .gallery-item:hover { border-color: var(--snow-white); transform: translateY(-5px); }
+
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Sales Bar */
+        .sales-bar {
+            background: var(--snow-white);
+            color: var(--space-black);
+            padding: 40px 20px;
+            text-align: center;
+            position: sticky;
+            bottom: 0;
+            z-index: 100;
+            box-shadow: 0 -10px 30px rgba(0,0,0,0.5);
+        }
+
+        .cta-btn {
+            background-color: var(--space-black);
+            color: var(--snow-white);
+            padding: 18px 50px;
+            text-decoration: none;
+            font-weight: 900;
+            display: inline-block;
+            margin-top: 15px;
+            transition: 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .cta-btn:hover { letter-spacing: 3px; background: #000; }
+
+        /* Description & Specs */
+        .content-section {
+            max-width: 900px;
+            margin: 80px auto;
+            padding: 0 20px;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .features-grid { grid-template-columns: 1fr; }
+            .sales-bar { position: relative; }
+        }
+
+        .disclaimer { font-size: 0.75rem; opacity: 0.5; text-align: center; padding: 20px; text-transform: uppercase; }
+        footer { padding: 60px; text-align: center; border-top: 1px solid var(--accent-glow); opacity: 0.8; font-weight: 700; letter-spacing: 2px; }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <p>Premium Protection for the Tribe</p>
+        <h1>BORN TO CREATE.</h1>
+    </header>
+
+    <h2 class="gallery-title">The Artist Series Showcase</h2>
+    
+    <div class="image-gallery">
+        <div class="gallery-item">
+            <img src="https://i.postimg.cc/QtBBbtYW/airpod-max-cases-aop-(2).jpg" alt="Content Engine Badge Detail">
+            <p style="text-align: center; font-size: 0.8rem; padding-top: 10px; text-transform: uppercase;">Signature Creator Emblem</p>
+        </div>
+        
+        <div class="gallery-item">
+            <img src="https://i.postimg.cc/cLsrzTkV/airpod-max-cases-aop-(1).jpg" alt="Full Headphone Profile">
+            <p style="text-align: center; font-size: 0.8rem; padding-top: 10px; text-transform: uppercase;">Low-Profile Ergonomic Fit</p>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://i.postimg.cc/J7Z04S96/airpod-max-cases-aop.jpg" alt="Rear Angle View">
+            <p style="text-align: center; font-size: 0.8rem; padding-top: 10px; text-transform: uppercase;">Precision Impact Armor</p>
+        </div>
+    </div>
+
+    <div class="content-section">
+        <p style="font-size: 1.2rem; font-weight: 300; text-align: center; line-height: 1.8;">
+            Wrap your AirPods Max in a slim, sturdy shell that carries a bold, cosmic badge of creativity. These polycarbonate cases hug each earcup with a glossy or matte finish that resists scratches and light impacts while keeping wireless and wired charging fully functional. The design’s vibrant emblem and swirling colors give your headphones a signature look—like a tiny portable gallery that travels with your work sessions, commutes, and late-night edits.
+        </p>
+
+        <div class="features-grid">
+            <div>
+                <h3 style="border-bottom: 1px solid var(--snow-white); padding-bottom: 10px; text-transform: uppercase;">Product Features</h3>
+                <ul style="list-style: none; padding: 0; font-weight: 300;">
+                    <li>• 100% polycarbonate for impact/scratch resistance</li>
+                    <li>• Compatible with wired and wireless charging</li>
+                    <li>• Slim, lightweight profile preserves original fit</li>
+                    <li>• Made in South Korea; adult sizing</li>
+                </ul>
+            </div>
+            <div>
+                <h3 style="border-bottom: 1px solid var(--snow-white); padding-bottom: 10px; text-transform: uppercase;">Care Instructions</h3>
+                <p style="font-weight: 300;">Wipe the dust or any dirt off gently with a clean, dry cloth. Preserve the cosmic finish by avoiding harsh chemicals or abrasive materials.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="sales-bar">
+        <div style="font-size: 1.8rem; font-weight: 900; text-transform: uppercase;">CONTENT ENGINE 2.0 SHELLS — $28.98</div>
+        <a href="https://benjymike.gumroad.com/l/fhtgs" class="cta-btn">PURCHASE MAX CASES ON GUMROAD</a>
+    </div>
+
+    <p class="disclaimer">Note: Protective shells only. AirPods Max headphones are not included.</p>
+
+    <footer>
+        © 2026 CONTENT ENGINE 2.0 | BORN TO CREATE.
+    </footer>
+
+</body>
+</html>
